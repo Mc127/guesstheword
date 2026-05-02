@@ -29,7 +29,6 @@ bool printtp(char c, string s, string &mine)
 
 int main()
 {
-
     t_word wordList[] = {
         {"eat", "we do this every day to survive"},
         {"sleep", "you do this every night"},
@@ -41,7 +40,7 @@ int main()
         {"drive", "you control a car"},
         {"code", "programmers do this"},
         {"think", "you use your brain"},
-    
+
         {"apple", "red or green fruit"},
         {"bread", "baked food from flour"},
         {"water", "essential liquid"},
@@ -52,7 +51,7 @@ int main()
         {"clock", "tells time"},
         {"plant", "grows in soil"},
         {"stone", "small rock"},
-    
+
         {"river", "flowing water"},
         {"ocean", "huge salt water"},
         {"mountain", "very high land"},
@@ -63,7 +62,7 @@ int main()
         {"cloud", "in the sky"},
         {"rain", "water from sky"},
         {"storm", "strong wind + rain"},
-    
+
         {"music", "organized sound"},
         {"dance", "move with rhythm"},
         {"paint", "use colors"},
@@ -74,7 +73,7 @@ int main()
         {"guitar", "string instrument"},
         {"drum", "you hit it"},
         {"stage", "where people perform"},
-    
+
         {"happy", "feeling good"},
         {"sad", "not happy"},
         {"angry", "very mad"},
@@ -85,7 +84,7 @@ int main()
         {"brave", "not afraid"},
         {"kind", "nice to others"},
         {"smart", "good thinking"},
-    
+
         {"school", "place to learn"},
         {"teacher", "teaches students"},
         {"student", "person learning"},
@@ -96,7 +95,7 @@ int main()
         {"lesson", "what you learn"},
         {"class", "group of students"},
         {"homework", "school work at home"},
-    
+
         {"computer", "electronic machine"},
         {"keyboard", "used to type"},
         {"mouse", "controls cursor"},
@@ -111,7 +110,7 @@ int main()
         {"shop", "store"},
         {"park", "green area"},
         {"garden", "plants grow here"},
-    
+
         {"dog", "loyal animal"},
         {"cat", "meows"},
         {"bird", "can fly"},
@@ -122,7 +121,7 @@ int main()
         {"snake", "no legs"},
         {"frog", "jumps"},
         {"bee", "makes honey"},
-    
+
         {"gold", "yellow metal"},
         {"silver", "gray metal"},
         {"money", "buy things"},
@@ -132,8 +131,7 @@ int main()
         {"work", "earn money"},
         {"job", "occupation"},
         {"boss", "leader"},
-        {"team", "group working together"}
-    };
+        {"team", "group working together"}};
     int totalWords = sizeof(wordList) / sizeof(wordList[0]);
     srand(time(NULL));
     int i = rand()% totalWords;
@@ -165,7 +163,14 @@ int main()
             cout << "\n=====================\n";
         }
         else
+        {
             cout << "nop huh huh huh \n";
+            cout << "=====================\n";
+            for (size_t i = 0; i < mine.length(); i++)
+                cout << " " << mine[i];
+            cout << " " << key.length();
+            cout << "\n=====================\n";
+        }
         if (j == 1)
         {
             cout << "============================\n";
